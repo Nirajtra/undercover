@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { RoleBadge } from "./RoleBadge";
-import { ThumbsUp, Users, UserX } from "lucide-react";
+import { ThumbsDown, Users, UserX } from "lucide-react";
 import { Player } from "../../types/game";
 import { useEffect, useState } from "react";
 import { useSound } from "@/context/SoundContext";
@@ -202,7 +202,7 @@ export const PlayerList = ({
                     aria-label={t("voting.vote")}
                     className="shrink-0 rounded-full hover:scale-110 active:scale-90"
                   >
-                    <ThumbsUp className="h-4 w-4" />
+                    <ThumbsDown className="h-4 w-4" />
                   </Button>
                 )}
                 {/* Scores Overview: used in GameSetup.tsx */}
